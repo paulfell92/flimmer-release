@@ -1,6 +1,6 @@
 # Raphlix – Downloads
 
-Fertige Installationsdatei für Raphlix (Android TV), aktuell Version 0.1.24.
+Fertige Installationsdatei für Raphlix (Android TV), aktuell Version 0.1.25.
 
 Am Fernseher in der App **Downloader** eingeben:
 
